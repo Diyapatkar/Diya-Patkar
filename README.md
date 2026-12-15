@@ -1,59 +1,60 @@
 <!-- ================================================= -->
-<!--                  HERO SECTION                    -->
+<!--       DIYA PATKAR | DATA INTELLIGENCE LAB         -->
 <!-- ================================================= -->
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F36,100:00D9FF&height=180&section=header&text=DIYA%20PATKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20AI%20ANALYTICS&descSize=13&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020817,40:08243B,100:00CFFF&height=200&section=header&text=DIYA%20PATKAR&fontSize=48&fontColor=FFFFFF&fontAlignY=38&desc=DATA%20INTELLIGENCE%20%7C%20ANALYTICS%20%7C%20ARTIFICIAL%20INTELLIGENCE&descSize=12&descAlignY=60&animation=fadeIn" width="100%"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Building+Data-Driven+Solutions;Exploring+AI-Powered+Analytics" alt="Typing animation" />
+### ◈ PERSONAL DATA INTELLIGENCE LAB ◈
+
+**ANALYTICS • TECHNOLOGY • INNOVATION**
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=16&pause=1200&color=00D9FF&center=true&vCenter=true&width=650&lines=Initializing+Data+Intelligence+System...;SQL+%7C+EXCEL+%7C+POWER+BI+%7C+PYTHON;Transforming+Data+Into+Intelligence;Building+AI-Powered+Analytics+Solutions" />
 
 <br/>
 
-<a href="https://github.com/Diyapatkar">
-<img src="https://img.shields.io/badge/GitHub-Diyapatkar-0B1F36?style=for-the-badge&logo=github&logoColor=00D9FF"/>
-</a>
-
-<img src="https://komarev.com/ghpvc/?username=Diyapatkar&style=for-the-badge&color=0891B2&label=PROFILE+VIEWS" />
+[![GitHub](https://img.shields.io/badge/GITHUB-EXPLORE-00CFFF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diyapatkar)
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-CONNECT-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/diya-patkar-b8944a396)
 
 </div>
 
 ---
 
-## `01` // ABOUT ME
+## ◈ 01. SYSTEM PROFILE
 
-<img align="right" width="125" src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" />
+> "Sometimes you gotta run before you can walk."
 
-Hello! I'm **Diya Patkar**, a Computer Science graduate passionate about Data Analytics, Business Intelligence and Artificial Intelligence.
+Hello! I'm **Diya Patkar**, a Computer Science graduate interested in Data Analytics, Business Intelligence and Artificial Intelligence.
 
-I enjoy exploring datasets, discovering patterns, solving analytical problems and transforming raw data into meaningful business insights.
+I enjoy transforming raw datasets into meaningful insights, developing dashboards and using analytical thinking to solve business problems.
 
-- 🎓 B.Sc. Computer Science Graduate (2026)
-- 📊 Interested in Data Analytics & Business Intelligence
-- 💻 Working with SQL, Excel, Power BI and Python
-- 🤖 Exploring Generative AI and AI-powered analytics
-- 🚀 Building practical, real-world analytics projects
-- 🌱 Continuously learning and improving my skills
+**SYSTEM INFORMATION**
 
-<br clear="right"/>
+| Parameter | Details |
+|---|---|
+| Name | Diya Patkar |
+| Education | B.Sc. Computer Science, 2026 |
+| Career Focus | Junior Data Analyst |
+| Primary Skills | SQL, Excel, Power BI, Python |
+| Interests | Business Intelligence, GenAI Analytics |
+| Location | India |
+| Status | Open to Entry-Level Opportunities |
 
 ---
 
-## `02` // TECHNICAL ARSENAL
+## ◈ 02. TECHNOLOGY SYSTEMS
 
-### DATA ANALYTICS & PROGRAMMING
-
-<p align="left">
-<img src="https://skillicons.dev/icons?i=python,mysql,git,github,vscode&theme=dark" />
-</p>
+### ANALYTICS CORE
 
 <p>
-<img src="https://img.shields.io/badge/Microsoft_Excel-107C41?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
 <img src="https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
 </p>
 
-### PYTHON LIBRARIES
+### DATA PROCESSING MODULE
 
 <p>
 <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
@@ -61,117 +62,146 @@ I enjoy exploring datasets, discovering patterns, solving analytical problems an
 <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge"/>
 </p>
 
-### ANALYTICAL WORKFLOW
+### DEVELOPMENT ENVIRONMENT
 
-`Data Cleaning` → `Data Analysis` → `SQL Queries` → `Visualization` → `Business Insights`
+<p>
+<img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white"/>
+<img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+</p>
 
----
+**ANALYTICAL WORKFLOW**
 
-## `03` // FEATURED PROJECTS
-
-### 🔹 01. AI-POWERED RETAIL ANALYTICS
-
-**Titan-Inspired Retail Sales, Cost & Profitability Analytics**
-
-A comprehensive retail analytics project focused on sales performance, cost analysis, profitability, customer behavior and business insights.
-
-**Tools:** Python | SQL Server | Excel | Power BI | Generative AI
-
-**Key Highlights**
-- Analyzed 10,564 retail records.
-- Generated ₹3.57 Crore in revenue.
-- Analyzed ₹66.36 Lakh in profit.
-- Built executive, operations and product profitability dashboards.
-
-<a href="https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+`DATA COLLECTION` → `DATA CLEANING` → `SQL ANALYSIS` → `VISUALIZATION` → `BUSINESS INSIGHTS`
 
 ---
 
-### 🔹 02. SQL + POWER BI SALES ANALYTICS
+## ◈ 03. PROJECT LABORATORY
 
-Analyzed sales transactions, product performance, regional revenue and profitability using SQL Server and Power BI.
+### [01] RETAIL INTELLIGENCE SYSTEM
 
-**Tools:** SQL Server | Power BI
+**AI-Powered Titan-Inspired Retail Sales, Cost & Profitability Analytics**
 
-<a href="https://github.com/Diyapatkar/sales-analysis-sql-powerbi">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+A comprehensive analytics solution designed to investigate retail performance, revenue, costs, profitability and customer behavior.
+
+**TECH STACK:** Python · SQL Server · Excel · Power BI · GenAI
+
+**SYSTEM OUTPUT:**
+
+| Metric | Result |
+|---|---:|
+| Records Analyzed | 10,564 |
+| Total Revenue | ₹35.79 Crore |
+| Total Profit | ₹6.64 Crore |
+| Profit Margin | 18.55% |
+
+**Modules developed:**
+- Executive Performance Dashboard
+- Operations Analytics
+- Product Profitability Analysis
+- AI-Generated Business Insights
+
+[![EXPLORE REPOSITORY](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
 
 ---
 
-### 🔹 03. INTERACTIVE EXCEL SALES DASHBOARD
+### [02] SALES ANALYTICS ENGINE
 
-Developed an interactive sales dashboard to explore retail performance, sales trends and business insights.
+**SQL + Power BI Business Intelligence**
 
-**Tools:** Microsoft Excel | SQL Server
+Analyzed 10,000 sales transactions using SQL queries, CTEs, window functions and validation queries to identify revenue trends and business performance.
 
-<a href="https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+**TECH STACK:** SQL Server · Power BI
+
+[![EXPLORE REPOSITORY](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Diyapatkar/sales-analysis-sql-powerbi)
 
 ---
 
-### 🔹 04. SUPPLY CHAIN INVENTORY RISK ANALYTICS
+### [03] EXCEL DASHBOARD SYSTEM
+
+**Interactive Excel Sales Dashboard**
+
+An interactive dashboard developed to explore sales performance, business trends and important metrics.
+
+**TECH STACK:** Microsoft Excel · SQL Server
+
+[![EXPLORE REPOSITORY](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
+
+---
+
+### [04] SUPPLY CHAIN INTELLIGENCE
+
+**Inventory Risk & Supply Chain Analytics**
 
 Analyzed inventory levels, reorder points, stock risks and supply chain performance to identify potential inventory issues.
 
-**Tools:** Excel | SQL Server | Power BI
+**TECH STACK:** Excel · SQL Server · Power BI
 
-<a href="https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics">
-<img src="https://img.shields.io/badge/EXPLORE_PROJECT-00D9FF?style=for-the-badge&logo=github&logoColor=black"/>
-</a>
+[![EXPLORE REPOSITORY](https://img.shields.io/badge/EXPLORE_REPOSITORY-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics)
 
 ---
 
-## `04` // CERTIFICATIONS & LEARNING
+## ◈ 04. CERTIFICATION DATABASE
 
-- 🏅 Deloitte – Data Analytics Job Simulation
-- 🏅 HP Foundation – Data Science & Analytics
-- 🏅 TATA – GenAI Powered Data Analytics Job Simulation
-- 🏅 Coursera – Data Analytics
-- 🏅 Forage – Excel Skills
-- 🏅 Data Mapping & MySQL Database Internship
+**GENERATIVE AI & ARTIFICIAL INTELLIGENCE**
+
+| Certification | Access |
+|---|---|
+| BCG X – GenAI Job Simulation | [VIEW PDF](https://github.com/Diyapatkar/Certifications/blob/main/BCG%20X%20GenAI%20Job%20Simulation.pdf) |
+| Using AI in the Workplace – Job Simulation | [VIEW PDF](https://github.com/Diyapatkar/Certifications/blob/main/Using%20AI%20in%20the%20Workplace%20Job%20Simulation.pdf) |
+| TATA – GenAI Powered Data Analytics | [VIEW REPOSITORY](https://github.com/Diyapatkar/Certifications) |
+
+**DATA ANALYTICS & TECHNICAL LEARNING**
+
+- Deloitte – Data Analytics Job Simulation
+- HP Foundation – Data Science & Analytics
+- Coursera – Data Analytics
+- Forage – Excel Skills
+- Data Mapping & MySQL Database Internship
+
+[![ALL CERTIFICATES](https://img.shields.io/badge/VIEW_ALL_CERTIFICATES-00D9FF?style=for-the-badge&logo=github&logoColor=black)](https://github.com/Diyapatkar/Certifications)
 
 ---
 
-## `05` // GITHUB ANALYTICS
+## ◈ 05. SYSTEM DIAGNOSTICS
 
 <div align="center">
 
-<a href="https://github.com/Diyapatkar">
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&icon_color=00D9FF&text_color=CBD5E1" />
-</a>
+<img width="48%" src="https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=071525&title_color=00D9FF&icon_color=00D9FF&text_color=DCEAF7" />
 
-<a href="https://github.com/Diyapatkar">
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&theme=tokyonight&hide_border=true&bg_color=020617&title_color=00D9FF&text_color=CBD5E1" />
-</a>
-
-<br/>
-
-<img width="90%" src="https://streak-stats.demolab.com?user=Diyapatkar&theme=tokyonight&hide_border=true&background=020617&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" />
+<img width="48%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&theme=tokyonight&hide_border=true&bg_color=071525&title_color=00D9FF&text_color=DCEAF7" />
 
 </div>
 
 ---
 
-## `06` // CAREER OBJECTIVE
+## ◈ 06. MISSION OBJECTIVE
 
-My goal is to start my professional journey as a **Junior Data Analyst**, strengthen my analytical and technical abilities, and create data-driven solutions that help businesses make better decisions.
+My mission is to begin my professional journey as a **Junior Data Analyst**, apply my technical and analytical skills to real-world business challenges, and develop intelligent solutions that support better decision-making.
 
-I believe in continuous learning, curiosity, experimentation and turning data into meaningful stories.
+I believe curiosity, continuous learning and practical experimentation are the foundation of innovation.
 
 ---
 
+## ◈ 07. ESTABLISH CONNECTION
+
+Interested in Data Analytics, Business Intelligence, AI and technology.
+
+I'm always open to connecting with professionals, learning opportunities and entry-level career opportunities.
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D9FF,50:0B1F36,100:020617&height=120&section=footer" width="100%"/>
+[![LINKEDIN](https://img.shields.io/badge/LINKEDIN-CONNECT_WITH_ME-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/diya-patkar-b8944a396)
 
-### DATA • TECHNOLOGY • CURIOSITY
+[![GITHUB](https://img.shields.io/badge/GITHUB-EXPLORE_MY_WORK-181717?style=for-the-badge&logo=github)](https://github.com/Diyapatkar)
 
-**Thanks for visiting my profile!**
+<br/>
 
-⭐ Explore my repositories and let's connect through data.
+### J.A.R.V.I.S. // DATA INTELLIGENCE SYSTEM
+
+**DATA IS THE FOUNDATION. INSIGHTS ARE THE POWER.**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00CFFF,50:08243B,100:020817&height=110&section=footer" width="100%"/>
 
 </div>
