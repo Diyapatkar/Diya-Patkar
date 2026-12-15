@@ -1,68 +1,84 @@
 # Diya Patkar
 My GitHub Profile - Data Analytics Portfolio
 
-# Hi there! 👋 Welcome to my GitHub Profile
+\<!-- ========== HERO SECTION ========== -->
 
-### Aspiring Data Analyst | SQL | Excel | Power BI | Python | AI-Powered Analytics
+\<div align="center">
 
-I'm a Computer Science graduate passionate about data analytics, business intelligence, and transforming raw data into meaningful insights.
+# 👋 HELLO, I'M DIYA!
 
-I enjoy working with data, solving analytical problems, building dashboards, and exploring how Generative AI can improve data analysis.
+### DATA ANALYST | BUSINESS INTELLIGENCE | AI-POWERED ANALYTICS
+
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Building+Data-Driven+Solutions;Exploring+AI-Powered+Analytics](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=20\&pause=1000\&color=00D9FF\&center=true\&vCenter=true\&width=650\&lines=Turning+Data+Into+Insights;SQL+%7C+Excel+%7C+Power+BI+%7C+Python;Building+Data-Driven+Solutions;Exploring+AI-Powered+Analytics)" alt="Typing SVG" />
+
+\<br/>
+
+
+\
+
+
+\</div>
 
 ---
 
-### 👨‍💻 About Me
+## 🧑‍💻 ABOUT ME
+
+I'm a Computer Science graduate passionate about Data Analytics, Business Intelligence, and Artificial Intelligence.
+
+I enjoy exploring datasets, identifying patterns, solving business problems, and transforming raw data into meaningful insights.
 
 - 🎓 B.Sc. Computer Science Graduate (2026)
-- 📊 Interested in Data Analytics and Business Intelligence.
-- 💻 Skilled in SQL, Excel, Power BI, and Python.
-- 🤖 Exploring AI-powered data analytics and Generative AI.
-- 🚀 Building practical projects to strengthen my analytical skills.
-- 📚 Always learning and improving my technical knowledge.
+- 📊 Interested in Data Analytics & Business Intelligence
+- 💻 Working with SQL, Excel, Power BI & Python
+- 🤖 Exploring Generative AI and AI-powered analytics
+- 🚀 Building practical analytics projects
+- 📚 Continuously learning new technologies
 
-### 🛠️ Technical Skills
+---
 
-| Category | Skills |
-|---|---|
-| Programming | Python |
-| Database | SQL, MySQL, SQL Server |
-| Data Analysis | Excel, Pandas, NumPy |
-| Visualization | Power BI, Matplotlib |
-| Other Tools | GitHub, VS Code |
-| AI | Generative AI, AI-powered analytics |
+## ⚡ TECH STACK
 
-### 📂 Featured Projects
+### Data Analytics & Programming
 
-**1. AI-Powered Titan Retail Sales & Cost Profitability Analytics**
+\<p> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge\&logo=mysql\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge\&logo=powerbi\&logoColor=black)"/> \</p>
 
-- Analyzed retail sales, costs, profit, and customer behavior.
-- Used Python, SQL, Excel, and Power BI.
-- Created business dashboards and analytical insights.
+### Python Libraries & Tools
 
-[View Project](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
+\<p> \<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge\&logo=visualstudiocode\&logoColor=white)"/> \</p>
 
-**2. Sales Analysis using SQL and Power BI**
+---
 
-- Analyzed sales trends, product performance, and regional profitability.
-- Used SQL Server and Power BI.
+## 🚀 FEATURED PROJECTS
 
-[View Project](https://github.com/Diyapatkar/sales-analysis-sql-powerbi)
+### 01 | AI-Powered Retail Analytics
 
-**3. Interactive Excel Sales Dashboard**
+**Titan-Inspired Retail Sales, Cost & Profitability Analytics**
 
-- Created an interactive dashboard for retail sales analysis.
-- Used Excel and SQL Server.
+Analyzed retail performance, revenue, costs, profit margins, customer behavior and business trends using Python, SQL, Excel and Power BI.
 
-[View Project](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
 
-**4. Supply Chain Inventory Risk Analytics**
 
-- Analyzed inventory levels and supply chain risks.
-- Used Excel, SQL Server, and Power BI.
+### 02 | SQL + Power BI Sales Analytics
 
-[View Project](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics)
+Analyzed sales trends, product performance, regional revenue and profitability using SQL Server and Power BI.
 
-### 📜 Certifications & Learning
+
+
+### 03 | Interactive Excel Dashboard
+
+Created an interactive retail sales dashboard to explore business performance and sales insights.
+
+
+
+### 04 | Supply Chain Inventory Risk Analytics
+
+Analyzed inventory levels, stock risks, reorder points and supply chain performance using Excel, SQL Server and Power BI.
+
+
+
+---
+
+## 📜 CERTIFICATIONS & LEARNING
 
 - Deloitte – Data Analytics Job Simulation
 - HP Foundation – Data Science & Analytics
@@ -71,14 +87,38 @@ I enjoy working with data, solving analytical problems, building dashboards, and
 - Forage – Excel Skills
 - Data Mapping & MySQL Database Internship
 
-### 🎯 Career Goal
+---
 
-To start my career as a Junior Data Analyst and use data, technology, and analytical thinking to solve real-world business problems.
+## 📊 GITHUB ANALYTICS
 
-### 🤝 Let's Connect
+\<div align="center">
 
-- GitHub: https://github.com/Diyapatkar
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=Diyapatkar\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" />
+
+\<img width="48%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar\&layout=compact\&theme=tokyonight\&hide_border=true)" />
+
+\<br/>
+
+\<img width="95%" src="[https://streak-stats.demolab.com?user=Diyapatkar&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Diyapatkar\&theme=tokyonight\&hide_border=true)" />
+
+\</div>
 
 ---
 
-⭐ Thanks for visiting my profile! Feel free to explore my projects.
+## 🎯 MY CAREER GOAL
+
+To build a career in Data Analytics, develop strong analytical skills, and create data-driven solutions that help businesses make better decisions.
+
+I believe in continuous learning, practical experimentation, and turning curiosity into real-world skills.
+
+---
+
+\<div align="center">
+
+### 💡 DATA • TECHNOLOGY • CURIOSITY
+
+**Thanks for visiting my profile!**
+
+⭐ Explore my repositories and let's connect through data.
+
+\</div>
