@@ -1,219 +1,174 @@
-<div align="center">
+# Diya Patkar | Aspiring Data Analyst
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=190&color=0:071426,100:123B55&text=DIYA%20PATKAR&fontColor=35D9F2&fontSize=48&fontAlignY=40&desc=DATA%20ANALYTICS%20%7C%20BUSINESS%20INTELLIGENCE&descAlignY=65&descSize=16&animation=fadeIn" width="100%" alt="Diya Patkar Portfolio"/>
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0:071426,100:087FAD&text=DIYA%20PATKAR&fontColor=FFFFFF&fontSize=48&fontAlignY=42&desc=ASPIRING%20DATA%20ANALYST%20%7C%20DATA%20%26%20BUSINESS%20INSIGHTS&descAlignY=62&descSize=14](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0:071426,100:087FAD\&text=DIYA%20PATKAR\&fontColor=FFFFFF\&fontSize=48\&fontAlignY=42\&desc=ASPIRING%20DATA%20ANALYST%20%7C%20DATA%20%26%20BUSINESS%20INSIGHTS\&descAlignY=62\&descSize=14)">     \<img src="[https://capsule-render.vercel.app/api?type=venom&height=220&color=0\:FFFFFF,100\:DDF7FC&text=DIYA%20PATKAR&fontColor=10243B&fontSize=48&fontAlignY=42&desc=ASPIRING%20DATA%20ANALYST%20%7C%20DATA%20%26%20BUSINESS%20INSIGHTS&descAlignY=62&descSize=14](https://capsule-render.vercel.app/api?type=venom\&height=220\&color=0\:FFFFFF,100\:DDF7FC\&text=DIYA%20PATKAR\&fontColor=10243B\&fontSize=48\&fontAlignY=42\&desc=ASPIRING%20DATA%20ANALYST%20%7C%20DATA%20%26%20BUSINESS%20INSIGHTS\&descAlignY=62\&descSize=14)" width="100%" alt="Diya Patkar - Aspiring Data Analyst">   \</picture> \</p>
 
-<br/>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/diya-patkar-b8944a396](https://www.linkedin.com/in/diya-patkar-b8944a396)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-087FAD?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-087FAD?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn">   \</a>   \<a href="[https://github.com/Diyapatkar](https://github.com/Diyapatkar)">     \<img src="[https://img.shields.io/badge/GitHub-Portfolio-10243B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Portfolio-10243B?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub">   \</a> \</p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=35D9F2&center=true&vCenter=true&width=650&lines=Aspiring+Data+Analyst;Transforming+Data+Into+Meaningful+Insights;Excel+%7C+SQL+%7C+Power+BI+%7C+Python;Exploring+AI-Powered+Analytics" alt="Animated introduction"/>
-
-<br/><br/>
-
-<a href="https://www.linkedin.com/in/diya-patkar-b8944a396">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT-35D9F2?style=for-the-badge&logo=linkedin&logoColor=071426" alt="LinkedIn"/>
-</a>
-<a href="https://github.com/Diyapatkar">
-<img src="https://img.shields.io/badge/GITHUB-FOLLOW-FFFFFF?style=for-the-badge&logo=github&logoColor=071426" alt="GitHub"/>
-</a>
-
-</div>
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=35D9F2&center=true&vCenter=true&width=650&lines=Transforming+data+into+meaningful+insights;Learning+%7C+Building+%7C+Analyzing;Aspiring+Junior+Data+Analyst](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=35D9F2\&center=true\&vCenter=true\&width=650\&lines=Transforming+data+into+meaningful+insights;Learning+%7C+Building+%7C+Analyzing;Aspiring+Junior+Data+Analyst)">     \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=17&duration=3000&pause=1000&color=087FAD&center=true&vCenter=true&width=650&lines=Transforming+data+into+meaningful+insights;Learning+%7C+Building+%7C+Analyzing;Aspiring+Junior+Data+Analyst](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=17\&duration=3000\&pause=1000\&color=087FAD\&center=true\&vCenter=true\&width=650\&lines=Transforming+data+into+meaningful+insights;Learning+%7C+Building+%7C+Analyzing;Aspiring+Junior+Data+Analyst)" alt="Animated introduction">   \</picture> \</p>
 
 ---
 
 ## 👩‍💻 About Me
 
-Hello! I'm **Diya Patkar**, a Computer Science graduate passionate about Data Analytics, Business Intelligence, and technology.
+I'm a **B.Sc. Computer Science graduate (2026)** and an aspiring Data Analyst interested in transforming raw data into meaningful insights that support better business decisions.
 
-I enjoy exploring datasets, identifying patterns, developing interactive dashboards, and transforming raw data into meaningful business insights.
+As a fresher, I am building practical experience through hands-on projects involving data cleaning, SQL analysis, Excel reporting, Power BI dashboards, and Python-based analytics.
 
-- 🎓 B.Sc. Computer Science Graduate — 2026
+- 🎓 B.Sc. Computer Science graduate
 - 📊 Interested in Data Analytics and Business Intelligence
-- 💻 Working with Excel, SQL, Power BI, and Python
-- 🤖 Exploring Generative AI in Data Analytics
-- 🚀 Building practical analytics projects
-- 🎯 Career Goal: Junior Data Analyst / AI-Enabled Data Analyst
+- 💡 Familiar with Excel, SQL, Power BI and Python
+- 🤖 Exploring Generative AI applications in data analytics
+- 🚀 Focused on continuous learning and practical project development
+
+**Career Objective:** To begin my career as a Junior Data Analyst and contribute analytical, problem-solving and technical skills while growing through real-world business challenges.
 
 ---
 
 ## 🛠️ Technical Skills
 
-<div align="center">
+### Programming & Data Analysis
 
-**Programming & Data Analysis**
+\<p>   \<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" height="42" alt="Python icon">   \<strong>Python\</strong>   \&nbsp;\&nbsp;   \<img src="[https://img.shields.io/badge/Pandas-150458?style=flat&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=flat\&logo=pandas\&logoColor=white)" alt="Pandas icon">   \<strong>Pandas\</strong>   \&nbsp;\&nbsp;   \<img src="[https://img.shields.io/badge/NumPy-013243?style=flat&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=flat\&logo=numpy\&logoColor=white)" alt="NumPy icon">   \<strong>NumPy\</strong>   \&nbsp;\&nbsp;   \<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=flat&logo=python&logoColor=white](https://img.shields.io/badge/Matplotlib-11557C?style=flat\&logo=python\&logoColor=white)" alt="Matplotlib icon">   \<strong>Matplotlib\</strong> \</p>
 
-<img src="https://skillicons.dev/icons?i=python,mysql" alt="Python and MySQL"/>
+### Database & Querying
 
-<br/><br/>
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=mysql](https://skillicons.dev/icons?i=mysql)" height="42" alt="MySQL icon">
+&#x20; \<strong>MySQL\</strong>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://skillicons.dev/icons?i=mssql](https://skillicons.dev/icons?i=mssql)" height="42" alt="Microsoft SQL Server icon">
+&#x20; \<strong>SQL Server\</strong>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://img.shields.io/badge/SQL-Querying-087FAD?style=flat&logo=databricks&logoColor=white](https://img.shields.io/badge/SQL-Querying-087FAD?style=flat\&logo=databricks\&logoColor=white)" alt="SQL">
+&#x20; \<strong>SQL\</strong>
+\</p>
 
-**Tools & Technologies**
+### Business Intelligence & Productivity
 
-<img src="https://skillicons.dev/icons?i=vscode,github,git" alt="Development tools"/>
+\<p>
+&#x20; \<img src="[https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F2C811?style=flat\&logo=powerbi\&logoColor=black)" alt="Power BI icon">
+&#x20; \<strong>Power BI\</strong>
+&#x20; \&nbsp;\&nbsp;
+&#x20; \<img src="[https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat\&logo=microsoftexcel\&logoColor=white)" alt="Excel icon">
+&#x20; \<strong>Microsoft Excel\</strong>
+\</p>
 
-<br/><br/>
+### Development Tools
 
-<img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=071426" alt="Power BI"/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" alt="SQL Server"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
+\<p>   \<img src="[https://skillicons.dev/icons?i=vscode](https://skillicons.dev/icons?i=vscode)" height="42" alt="Visual Studio Code icon">   \<strong>VS Code\</strong>   \&nbsp;\&nbsp;   \<img src="[https://skillicons.dev/icons?i=git](https://skillicons.dev/icons?i=git)" height="42" alt="Git icon">   \<strong>Git\</strong>   \&nbsp;\&nbsp;   \<img src="[https://skillicons.dev/icons?i=github](https://skillicons.dev/icons?i=github)" height="42" alt="GitHub icon">   \<strong>GitHub\</strong>   \&nbsp;\&nbsp;   \<img src="[https://skillicons.dev/icons?i=jupyter](https://skillicons.dev/icons?i=jupyter)" height="42" alt="Jupyter icon">   \<strong>Jupyter Notebook\</strong> \</p>
 
-</div>
+### Analytical Skills
 
-### Core Competencies
-
-- Data Cleaning and Transformation
+- Data Cleaning and Preparation
 - Exploratory Data Analysis (EDA)
-- SQL Queries, Joins, CTEs and Window Functions
-- Data Visualization and Dashboard Development
-- KPI and Business Performance Analysis
-- Inventory and Profitability Analysis
-- AI-Assisted Data Insights
+- SQL Queries and Data Validation
+- KPI Analysis and Business Reporting
+- Dashboard Development and Data Visualization
+- Basic Statistical Analysis
+- GenAI-assisted Analytics
 
 ---
 
 ## 📂 Featured Projects
 
-### 01. Retail Sales & Profitability Analytics
+### 1. AI-Powered Retail Sales, Cost & Profitability Analytics
 
-**Tools:** Python · SQL Server · Excel · Power BI · Generative AI
+**Tools:** Python | SQL Server | Excel | Power BI | Generative AI
 
-An end-to-end retail analytics project focused on sales performance, cost analysis, profitability, and business insights using a Titan-inspired sample dataset (not actual Titan company data).
+- Analyzed a 10,564-record Titan-inspired retail dataset (sample data, not official company data).
+- Evaluated revenue, cost, profit and profit margin.
+- Developed executive, operations and product profitability dashboards.
+- Used Python and SQL for data analysis and validation.
 
-**Key Highlights**
-- Analyzed 10,564 retail records.
-- Evaluated revenue, cost, profit, and profit margins.
-- Identified top-performing product categories and regions.
-- Developed Executive, Operations, and Product Profitability dashboards.
-- Explored AI-assisted business insights.
+**Key Results:** ₹35.79 Cr revenue | ₹6.64 Cr profit | 18.55% profit margin
 
-**Business Metrics**
+[View Project →](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
 
-| Metric | Result |
-|---|---:|
-| Total Revenue | ₹35.79 Crore |
-| Total Cost | ₹29.15 Crore |
-| Total Profit | ₹6.64 Crore |
-| Profit Margin | 18.55% |
-| Records Analyzed | 10,564 |
+### 2. Sales Analysis Using SQL & Power BI
 
-[**Explore Retail Analytics Project →**](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
+**Tools:** SQL | Power BI
 
----
-
-### 02. Sales Analysis Using SQL & Power BI
-
-**Tools:** SQL · Power BI
-
-A sales analytics project using SQL and Power BI to explore transaction-level data and identify business performance trends.
-
-**Key Highlights**
 - Analyzed 10,000 sales transactions.
-- Used CTEs and Window Functions.
-- Performed data validation using SQL queries.
+- Used SQL CTEs and window functions for business analysis.
 - Evaluated product and regional performance.
-- Created interactive Power BI visualizations.
+- Created visual reports to communicate key business insights.
 
-[**Explore SQL & Power BI Project →**](https://github.com/Diyapatkar/sales-analysis-sql-powerbi)
+[View Project →](https://github.com/Diyapatkar/sales-analysis-sql-powerbi)
 
----
+### 3. Interactive Excel Sales Dashboard
 
-### 03. Interactive Excel Sales Dashboard
+**Tools:** Microsoft Excel | PivotTables | Charts
 
-**Tools:** Microsoft Excel
+- Developed an interactive sales dashboard.
+- Organized and analyzed sales information.
+- Presented business performance through visual summaries.
 
-An interactive Excel dashboard designed to analyze sales performance and present important business KPIs.
+[View Project →](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
 
-**Key Highlights**
-- Created an interactive sales dashboard.
-- Used PivotTables and charts for analysis.
-- Organized important business metrics.
-- Presented sales trends through visual reporting.
+### 4. Supply Chain & Inventory Risk Analytics
 
-[**Explore Excel Dashboard →**](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
+**Tools:** Python | SQL | Power BI
 
----
+- Analyzed inventory levels, reorder points and lead times.
+- Identified products requiring inventory attention.
+- Explored monthly trends and stock-related risks.
+- Presented findings to support inventory monitoring.
 
-### 04. Supply Chain & Inventory Risk Analytics
-
-**Tools:** Python · SQL · Power BI
-
-A data analytics project focused on inventory availability, reorder points, stock risks, and supply chain performance.
-
-**Key Highlights**
-- Analyzed inventory and reorder point data.
-- Identified products below reorder levels.
-- Evaluated supplier lead times.
-- Explored inventory trends and potential stock risks.
-- Developed actionable supply chain insights.
-
-[**Explore Supply Chain Project →**](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics)
+[View Project →](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics)
 
 ---
 
-## 📜 Certifications & Job Simulations
-
-| Certification / Program | Focus Area |
-|---|---|
-| BCG X – GenAI Job Simulation | Generative AI |
-| Deloitte – Data Analytics Simulation | Data Analytics |
-| TATA – GenAI Powered Data Analytics | AI & Analytics |
-| HP Foundation – Data Science & Analytics | Data Science |
-| Coursera – Data Analytics | Data Analytics |
-| Forage – Excel Skills | Microsoft Excel |
-| Data Mapping & MySQL Database Internship | Database Management |
-| Using AI in the Workplace Job Simulation | AI Applications |
-
-**Selected Certificates**
+## 📜 Certifications & Learning
 
 - [BCG X – GenAI Job Simulation](https://github.com/Diyapatkar/Certifications/blob/main/BCG%20X%20GenAI%20Job%20Simulation.pdf)
-- [Using AI in the Workplace Job Simulation](https://github.com/Diyapatkar/Certifications/blob/main/Using%20AI%20in%20the%20Workplace%20Job%20Simulation.pdf)
+- Deloitte – Data Analytics Job Simulation
+- TATA – GenAI Powered Data Analytics Simulation
+- HP Foundation – Data Science & Analytics
+- Coursera – Data Analytics
+- Forage – Excel Skills
+- Data Mapping & MySQL Database Internship
+- [Using AI in the Workplace – Job Simulation](https://github.com/Diyapatkar/Certifications/blob/main/Using%20AI%20in%20the%20Workplace%20Job%20Simulation.pdf)
 
-[**View All Certificates →**](https://github.com/Diyapatkar/Certifications)
-
----
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&bg_color=071426&title_color=35D9F2&text_color=FFFFFF&icon_color=35D9F2&include_all_commits=true" alt="GitHub Statistics"/>
-
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&bg_color=071426&title_color=35D9F2&text_color=FFFFFF" alt="Most Used Languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=Diyapatkar&hide_border=true&background=071426&ring=35D9F2&fire=35D9F2&currStreakLabel=35D9F2&sideLabels=FFFFFF&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=B8C9D8" alt="GitHub Contribution Streak"/>
-
-</div>
+[Explore All Certifications →](https://github.com/Diyapatkar/Certifications)
 
 ---
 
 ## 🎓 Education
 
-**Bachelor of Science in Computer Science**
+**Bachelor of Science – Computer Science**
 
-Sant Rawool Maharaj Mahavidyalaya, Kudal  
-University of Mumbai | 2026
+Sant Rawool Maharaj Mahavidyalaya, Kudal
+University of Mumbai
+
+- Graduation Year: 2026
+- CGPA: **7.45&#x20;**
+
+**12th Class - HSC (Science)**
+
+Br. Balasaheb Khardekar Mahavidyalaya, Vengurla
+
+- Passing Year :  2023
+- Percentage : **67.50 %**
+
+**10 th Class - SSC**
+
+Vengurla HighSchool, Vengurla
+
+- Passing Year : 2021
+- Percentage : **87.20 %**
 
 ---
 
-## 🤝 Let's Connect
+## 📊 GitHub Analytics
 
-I am interested in connecting with data professionals, learning from the analytics community, and exploring opportunities to grow in the Data Analytics field.
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&bg_color=071426&title_color=35D9F2&text_color=FFFFFF&icon_color=35D9F2](https://github-readme-stats.vercel.app/api?username=Diyapatkar\&show_icons=true\&hide_border=true\&bg_color=071426\&title_color=35D9F2\&text_color=FFFFFF\&icon_color=35D9F2)">     \<img src="[https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=087FAD&text_color=10243B&icon_color=087FAD](https://github-readme-stats.vercel.app/api?username=Diyapatkar\&show_icons=true\&hide_border=true\&bg_color=FFFFFF\&title_color=087FAD\&text_color=10243B\&icon_color=087FAD)" height="165" alt="GitHub statistics">   \</picture>   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&bg_color=071426&title_color=35D9F2&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar\&layout=compact\&hide_border=true\&bg_color=071426\&title_color=35D9F2\&text_color=FFFFFF)">     \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=087FAD&text_color=10243B](https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar\&layout=compact\&hide_border=true\&bg_color=FFFFFF\&title_color=087FAD\&text_color=10243B)" height="165" alt="Most used programming languages">   \</picture> \</p>
 
-<div align="center">
+---
 
-<a href="https://www.linkedin.com/in/diya-patkar-b8944a396">
-<img src="https://img.shields.io/badge/LINKEDIN-CONNECT%20WITH%20ME-35D9F2?style=for-the-badge&logo=linkedin&logoColor=071426" alt="LinkedIn"/>
-</a>
+## 🤝 Connect With Me
 
-<a href="https://github.com/Diyapatkar">
-<img src="https://img.shields.io/badge/GITHUB-EXPLORE%20MY%20WORK-FFFFFF?style=for-the-badge&logo=github&logoColor=071426" alt="GitHub"/>
-</a>
+\<p align="center">   \<a href="[https://www.linkedin.com/in/diya-patkar-b8944a396](https://www.linkedin.com/in/diya-patkar-b8944a396)">     \<img src="[https://img.shields.io/badge/LinkedIn-Diya%20Patkar-087FAD?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Diya%20Patkar-087FAD?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn profile">   \</a>   \<a href="[https://github.com/Diyapatkar](https://github.com/Diyapatkar)">     \<img src="[https://img.shields.io/badge/GitHub-Diyapatkar-10243B?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Diyapatkar-10243B?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub profile">   \</a> \</p>
 
-<br/><br/>
+\<p align="center">   \<i>Learning continuously. Building practically. Growing through data.\</i> \</p>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=100&color=0:071426,100:123B55&section=footer&text=TURNING%20DATA%20INTO%20MEANINGFUL%20INSIGHTS&fontColor=35D9F2&fontSize=17&animation=fadeIn" width="100%" alt="Portfolio Footer"/>
-
-**Thank you for visiting my portfolio!**
-
-</div>
+\<p align="center">   \<picture>     \<source media="(prefers-color-scheme: dark)" srcset="[https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0:071426,100:087FAD](https://capsule-render.vercel.app/api?type=rect\&height=70\&section=footer\&color=0:071426,100:087FAD)">     \<img src="[https://capsule-render.vercel.app/api?type=rect&height=70&section=footer&color=0\:DDF7FC,100\:FFFFFF](https://capsule-render.vercel.app/api?type=rect\&height=70\&section=footer\&color=0\:DDF7FC,100\:FFFFFF)" width="100%" alt="Footer">   \</picture> \</p>
