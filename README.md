@@ -158,18 +158,39 @@ University of Mumbai
 - Graduation Year: 2026
 - CGPA: 7.45
 
+**Class 12th - HSC**
+
+Br. Balasaheb Khardekar Mahavidyalaya, Vengurla
+
+- Passing Year : 2023
+- Percentage : 67.50 %
+
+**Class 10th - SSC**
+
+- Passing Year : 2021
+- Percentage : 87.20 %
+
 ---
 
 ## 💼 Internship Experience
 
-**Data Mapping & MySQL Database Intern**
+**Data Mapping & MySQL Database Intern**  
+**Vyosim Techlab, Kudal**  
+*February 2024 – June 2024*
 
-Vyosim Techlab, Kudal  
-February 2024 – June 2024
+During my internship, I gained practical experience in data mapping, data quality checking, and working with structured data and MySQL databases.
 
-- Gained practical exposure to data mapping and MySQL databases.
-- Worked with database-related tasks and structured data.
-- Developed an understanding of data organization and database concepts.
+**Key Responsibilities & Learning:**
+- Performed data quality checks to identify inaccuracies, missing values, and incorrect records.
+- Identified and removed duplicate records to improve data consistency.
+- Reviewed and corrected inconsistent data formats and incorrect entries.
+- Identified data errors and supported the maintenance of accurate, well-organized records.
+- Gained practical understanding of structured data management and using SQL to work with MySQL databases.
+
+**Key Takeaway:**  
+Developed a strong understanding of data accuracy, consistency, data cleaning, and the importance of maintaining reliable records for effective database management.
+
+📄 **[View Internship Certificate](https://github.com/Diyapatkar/Certifications/blob/main/Data%20mapping%20%26%20MYSQL%20Intership%20certificate.pdf)**
 
 ---
 
@@ -189,20 +210,31 @@ February 2024 – June 2024
 📂 **[Explore My Certifications](https://github.com/Diyapatkar/Certifications)**
 
 ---
-
-## 📈 GitHub Statistics
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&title_color=0891B2&icon_color=0891B2&text_color=334155&bg_color=FFFFFF)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&title_color=0891B2&text_color=334155&bg_color=FFFFFF)
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Diyapatkar&hide_border=true&background=FFFFFF&ring=0891B2&fire=06B6D4&currStreakLabel=0891B2&sideLabels=334155&dates=64748B)
-
----
-
 ## 🎯 Career Objective
 
-As an aspiring Data Analyst, I aim to begin my professional journey in Data Analytics and Business Intelligence by applying my skills in Excel, SQL, Power BI, and Python. I am eager to work on real-world business problems, transform data into meaningful insights, and continuously strengthen my analytical and technical skills.
+I am an aspiring **Data Analyst and Business Intelligence professional** with a B.Sc. in Computer Science and practical project experience in data analysis, reporting, and dashboard development.
+
+**My Technical Focus**
+- **Data Analysis:** Excel, SQL, Python, Pandas and NumPy
+- **Business Intelligence:** Power BI, data visualization and interactive dashboards
+- **AI & Analytics:** Generative AI and AI-assisted data insights
+
+**My Career Goal**
+
+To apply my analytical thinking and technical skills to solve business problems, identify meaningful patterns in data, and support informed decision-making. I am eager to learn from industry professionals, contribute to real-world projects, and grow as a data analytics professional.
+
+**Roles I Am Looking For**
+- Junior Data Analyst
+- Associate Data Analyst
+- Junior BI Analyst
+- MIS / Reporting Analyst
+- Data Analyst Trainee
+- SQL Analyst Trainee
+
+**What I Bring**
+- Hands-on experience through academic and self-driven analytics projects.
+- Ability to work with data, identify trends and communicate insights.
+- A continuous learning mindset and interest in emerging analytics technologies.
 
 ---
 
