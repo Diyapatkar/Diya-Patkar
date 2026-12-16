@@ -85,7 +85,7 @@ A data analytics project focused on inventory performance, reorder levels, produ
 
 **Dashboard Preview**
 
-[![Supply Chain Dashboard Screenshots](https://img.shields.io/badge/VIEW_PROJECT_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics/tree/main/Screenshots)
+[![Supply Chain Dashboard Screenshots](https://img.shields.io/badge/VIEW_PROJECT_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics/tree/main/Screenshots/Dashboard.png)
 
 **Key Highlights**
 - Analyzed inventory and reorder-point data.
