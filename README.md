@@ -1,4 +1,3 @@
-:::writing{variant="document" id="63821"}
 # 👩‍💻 DIYA RAMESH PATKAR
 
 ### Aspiring Data Analyst | SQL | Power BI | Excel | Python | Generative AI
@@ -201,4 +200,3 @@ I am interested in connecting with professionals, learning from the data communi
 ### ✨ Turning Data Into Insights. Learning, Building & Growing.
 
 ![Footer](https://capsule-render.vercel.app/api?type=rect&height=90&color=0ABDE3&section=footer)
-:::
