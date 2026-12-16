@@ -85,7 +85,7 @@ A data analytics project focused on inventory performance, reorder levels, produ
 
 **Dashboard Preview**
 
-[![Supply Chain Dashboard Screenshots](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics/tree/main/Screenshots/Dashboard.png)
+[![Supply Chain Dashboard](https://img.shields.io/badge/VIEW_SUPPLY_CHAIN_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics/tree/main/Screenshots)
 
 **Key Highlights**
 - Analyzed inventory and reorder-point data.
@@ -106,7 +106,7 @@ An interactive Excel dashboard designed to explore sales performance and communi
 
 **Dashboard Preview**
 
-![Interactive Excel Sales Dashboard](https://raw.githubusercontent.com/Diyapatkar/Interactive-Excel-Sales-Dashboard/main/Dashboard.png)
+[![Excel Sales Dashboard](https://img.shields.io/badge/VIEW_EXCEL_DASHBOARD-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard/blob/main/Dashboard.png)  
 
 **Key Highlights**
 - Organized and analyzed sales data.
@@ -124,13 +124,11 @@ An interactive Excel dashboard designed to explore sales performance and communi
 
 A business analytics project combining SQL querying and Power BI reporting to understand transaction performance.
 
-**Dashboard Preview – Sales Performance 1**
+**Dashboard Preview**
 
-![Sales Performance Dashboard 1](https://raw.githubusercontent.com/Diyapatkar/sales-analysis-sql-powerbi/main/Sales_Performance1.png)
+[![Sales Performance Dashboard](https://img.shields.io/badge/VIEW_SALES_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/sales-analysis-sql-powerbi/blob/main/Sales_Performance1.png)
 
-**Dashboard Preview – Sales Performance 2**
-
-![Sales Performance Dashboard 2](https://raw.githubusercontent.com/Diyapatkar/sales-analysis-sql-powerbi/main/Sales_Performance2.png)
+[![Sales Performance Dashboard 2](https://img.shields.io/badge/VIEW_SECOND_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/sales-analysis-sql-powerbi/blob/main/Sales_Performance2.png)
 
 **Key Highlights**
 - Analyzed 10,000 transactions.
