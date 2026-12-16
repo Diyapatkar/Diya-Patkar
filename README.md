@@ -2,7 +2,7 @@
 
 ### Aspiring Data Analyst | SQL | Power BI | Excel | Python | Generative AI
 
-![Profile banner](https://capsule-render.vercel.app/api?type=rect&height=120&color=0ABDE3&text=DATA%20ANALYTICS&fontColor=FFFFFF&fontSize=35&animation=fadeIn)
+![Profile Banner](https://capsule-render.vercel.app/api?type=rect&height=120&color=0ABDE3&text=DATA%20ANALYTICS&fontColor=FFFFFF&fontSize=35&animation=fadeIn)
 
 ![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Business+Intelligence;Building+Analytics+Projects;Learning+and+Growing+with+AI)
 
@@ -26,19 +26,11 @@ I enjoy exploring datasets, identifying trends, creating interactive dashboards,
 
 ---
 
-## 🖥️ Technology & Data Analytics
-
-![Data Analytics](https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85)
-
-I am interested in using data visualization, business intelligence and analytical tools to understand business performance and support data-driven decisions.
-
----
-
 ## 🛠️ Technical Skills
 
 ### Data Analytics & Visualization
 
-![Microsoft Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
+![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
 ### Programming & Libraries
@@ -51,7 +43,7 @@ I am interested in using data visualization, business intelligence and analytica
 ### Database & Development Tools
 
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Microsoft SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -68,14 +60,13 @@ I am interested in using data visualization, business intelligence and analytica
 
 ### 1. AI-Powered Retail Sales & Profitability Analytics
 
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
-
-![Retail Analytics](https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=80)
-
 An end-to-end retail analytics project using a Titan-inspired synthetic dataset to analyze sales, costs, profitability and business performance.
 
-**Key Highlights**
+**Dashboard Preview**
 
+[![Titan Retail Power BI Dashboard](https://img.shields.io/badge/VIEW_POWER_BI_DASHBOARDS-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics/tree/main/09_Screenshots/PowerBI_Dashboard)
+
+**Key Highlights**
 - Analyzed 10,564 records.
 - Evaluated revenue, cost, profit and profit margins.
 - Identified top-performing product categories and regions.
@@ -84,16 +75,40 @@ An end-to-end retail analytics project using a Titan-inspired synthetic dataset 
 
 **Tools:** Python | Pandas | NumPy | SQL Server | Excel | Power BI | Generative AI
 
-### 2. Interactive Excel Sales Dashboard
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github)](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
 
-[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
+---
 
-![Business Dashboard](https://images.unsplash.com/photo-1556761175-b413da4baf72?auto=format&fit=crop&w=1000&q=80)
+### 2. Supply Chain & Inventory Risk Analytics
+
+A data analytics project focused on inventory performance, reorder levels, product demand and supplier lead times.
+
+**Dashboard Preview**
+
+[![Supply Chain Dashboard Screenshots](https://img.shields.io/badge/VIEW_PROJECT_DASHBOARD-0891B2?style=for-the-badge&logo=powerbi&logoColor=white)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics/tree/main/Screenshots)
+
+**Key Highlights**
+- Analyzed inventory and reorder-point data.
+- Identified products below reorder levels.
+- Explored supplier lead-time patterns.
+- Examined monthly demand trends.
+- Evaluated inventory risks and stock availability.
+
+**Tools:** Python | SQL | Excel | Power BI
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github)](https://github.com/Diyapatkar/Supply-Chain-Inventory-Risk-Analytics)
+
+---
+
+### 3. Interactive Excel Sales Dashboard
 
 An interactive Excel dashboard designed to explore sales performance and communicate business insights through visual reporting.
 
-**Key Highlights**
+**Dashboard Preview**
 
+![Interactive Excel Sales Dashboard](https://raw.githubusercontent.com/Diyapatkar/Interactive-Excel-Sales-Dashboard/main/Dashboard.png)
+
+**Key Highlights**
 - Organized and analyzed sales data.
 - Used PivotTables and charts.
 - Designed an interactive dashboard.
@@ -101,31 +116,31 @@ An interactive Excel dashboard designed to explore sales performance and communi
 
 **Tools:** Microsoft Excel | PivotTables | Charts | Data Analysis
 
-### 3. Supply Chain Analytics
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github)](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
 
-A data analytics project focused on inventory performance, reorder levels, product demand and supplier lead times.
-
-**Key Highlights**
-
-- Analyzed inventory and reorder-point data.
-- Identified products below reorder levels.
-- Explored supplier lead-time patterns.
-- Examined monthly demand trends.
-
-**Tools:** Python | SQL | Excel | Power BI
+---
 
 ### 4. SQL & Power BI Business Analytics
 
 A business analytics project combining SQL querying and Power BI reporting to understand transaction performance.
 
-**Key Highlights**
+**Dashboard Preview – Sales Performance 1**
 
+![Sales Performance Dashboard 1](https://raw.githubusercontent.com/Diyapatkar/sales-analysis-sql-powerbi/main/Sales_Performance1.png)
+
+**Dashboard Preview – Sales Performance 2**
+
+![Sales Performance Dashboard 2](https://raw.githubusercontent.com/Diyapatkar/sales-analysis-sql-powerbi/main/Sales_Performance2.png)
+
+**Key Highlights**
 - Analyzed 10,000 transactions.
 - Used SQL CTEs and window functions.
 - Performed data validation.
 - Compared revenue and profit across categories and regions.
 
 **Tools:** SQL | Power BI | Data Visualization
+
+[![View Project](https://img.shields.io/badge/VIEW_PROJECT-0F172A?style=for-the-badge&logo=github)](https://github.com/Diyapatkar/sales-analysis-sql-powerbi)
 
 ---
 
