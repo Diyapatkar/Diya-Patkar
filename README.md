@@ -1,30 +1,37 @@
 
+![Diya Patkar Header](assets/header.svg)
 
-\<div align="center">
+<div align="center">
 
-# DIYA RAMESH PATKAR
+<h1>DIYA RAMESH PATKAR</h1>
 
-### DATA ANALYTICS • BUSINESS INTELLIGENCE • GENERATIVE AI
+<h3>DATA ANALYTICS • BUSINESS INTELLIGENCE • GENERATIVE AI</h3>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=0891B2&center=true&vCenter=true&width=750&height=45&lines=Aspiring+Data+Analyst;Transforming+Data+Into+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Excel;Exploring+AI-Powered+Analytics](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=19\&duration=2500\&pause=900\&color=0891B2\&center=true\&vCenter=true\&width=750\&height=45\&lines=Aspiring+Data+Analyst;Transforming+Data+Into+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Excel;Exploring+AI-Powered+Analytics)" alt="Typing Animation" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2500&pause=900&color=0891B2&center=true&vCenter=true&width=750&height=45&lines=Aspiring+Data+Analyst;Transforming+Data+Into+Insights;Building+Interactive+Power+BI+Dashboards;SQL+%7C+Python+%7C+Excel;Exploring+AI-Powered+Analytics" alt="Typing Animation" />
 
-\<br/>
+<br/>
 
-\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \&nbsp; \<a href="[https://github.com/Diyapatkar](https://github.com/Diyapatkar)"> \<img src="[https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+</a>
+&nbsp;
+<a href="https://github.com/Diyapatkar">
+<img src="https://img.shields.io/badge/GITHUB-Explore_My_Work-0F172A?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+</a>
 
-\<br/>\<br/>
+<br/><br/>
 
-\<img src="[https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/EXCEL-217346?style=flat-square\&logo=microsoftexcel\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white](https://img.shields.io/badge/SQL-00758F?style=flat-square\&logo=mysql\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black](https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square\&logo=powerbi\&logoColor=black)" />
-\<img src="[https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white](https://img.shields.io/badge/PYTHON-3776AB?style=flat-square\&logo=python\&logoColor=white)" />
-\<img src="[https://img.shields.io/badge/GENERATIVE_AI-6C63FF?style=flat-square&logo=googlecolab&logoColor=white](https://img.shields.io/badge/GENERATIVE_AI-6C63FF?style=flat-square\&logo=googlecolab\&logoColor=white)" />
+<img src="https://img.shields.io/badge/EXCEL-217346?style=flat-square&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+<img src="https://img.shields.io/badge/SQL-00758F?style=flat-square&logo=mysql&logoColor=white" alt="SQL"/>
+<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black" alt="Power BI"/>
+<img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+<img src="https://img.shields.io/badge/GENERATIVE_AI-6C63FF?style=flat-square&logo=googlecolab&logoColor=white" alt="Generative AI"/>
 
-\<br/>\<br/>
+<br/><br/>
 
-**Turning Data Into Insights | Building. Analyzing. Innovating.**
+<p><b>Turning Data Into Insights | Building. Analyzing. Innovating.</b></p>
 
-\</div>
+</div>
 
 ---
 
