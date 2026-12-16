@@ -196,15 +196,13 @@ Developed a strong understanding of data accuracy, consistency, data cleaning, a
 
 ## 📜 Certifications & Learning
 
+- Udemy – Data Analyst Course
 - Deloitte – Data Analytics Job Simulation
 - HP Foundation – Data Science & Analytics
 - TATA – GenAI Powered Data Analytics Job Simulation
-- Coursera – Data Analytics
 - Forage – Excel Skills
 - BCG X – GenAI Job Simulation
 - Using AI in the Workplace – Job Simulation
-- Udemy – Data Analyst Course
-- Adobe – Design Fundamentals with AI
 - Data Mapping & MySQL Database Internship Certificate
 
 📂 **[Explore My Certifications](https://github.com/Diyapatkar/Certifications)**
