@@ -1,229 +1,253 @@
+# 👩‍💻 DIYA RAMESH PATKAR
 
-<div align="center">
+\<div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=8&color=22D3EE" />
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=8&color=22D3EE](https://capsule-render.vercel.app/api?type=rect\&height=8\&color=22D3EE)" width="100%" />
 
-<img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:071A33,50:0B3154,100:22D3EE&text=DIYA%20PATKAR&fontColor=FFFFFF&fontSize=58&fontAlignY=42&desc=DATA%20ANALYST%20%7C%20BUSINESS%20INTELLIGENCE%20%7C%20AI&descSize=15&descAlignY=63&animation=fadeIn" width="100%" />
+### Aspiring Data Analyst | SQL | Power BI | Excel | Python | Generative AI
 
-<img src="https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=19&duration=3000&pause=900&color=0891B2&center=true&vCenter=true&width=650&lines=Transforming+Data+Into+Insights;Exploring+Business+Intelligence;Building+Analytics+Projects;Learning+%26+Growing+With+Technology" />
+\<img src="[https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Data+Analytics+%26+Business+Intelligence;Building+Real-World+Analytics+Projects;Learning+and+Growing+with+AI](https://readme-typing-svg.demolab.com?font=Inter\&weight=500\&size=20\&duration=3000\&pause=1000\&color=0891B2\&center=true\&vCenter=true\&width=650\&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Data+Analytics+%26+Business+Intelligence;Building+Real-World+Analytics+Projects;Learning+and+Growing+with+AI)" alt="Typing SVG" />
 
-<br/>
+\<br/>
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
-<a href="https://github.com/Diyapatkar">
-<img src="https://img.shields.io/badge/GITHUB-071A33?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+\<img src="[https://img.shields.io/badge/Focus-Data%20Analytics-0891B2?style=for-the-badge](https://img.shields.io/badge/Focus-Data%20Analytics-0891B2?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Interest-Generative%20AI-0F172A?style=for-the-badge](https://img.shields.io/badge/Interest-Generative%20AI-0F172A?style=for-the-badge)" /> \<img src="[https://img.shields.io/badge/Status-Open%20to%20Opportunities-06B6D4?style=for-the-badge](https://img.shields.io/badge/Status-Open%20to%20Opportunities-06B6D4?style=for-the-badge)" />
 
-</div>
+\<br/>\<br/>
+
+\<a href="YOUR_LINKEDIN_URL"> \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" /> \</a> \<a href="[https://github.com/Diyapatkar](https://github.com/Diyapatkar)"> \<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Work-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Work-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+\</div>
 
 ---
 
-<h2 align="center">01 — ABOUT ME</h2>
+## 👋 About Me
 
-<div align="center">
+I am a **B.Sc. Computer Science graduate** and an aspiring Data Analyst interested in transforming raw data into meaningful insights that support better business decisions.
 
-### Hello, I'm Diya Ramesh Patkar 👋
+I enjoy working with data, exploring patterns, creating interactive dashboards, and solving analytical problems using technology.
 
-**Computer Science Graduate | Aspiring Data Analyst**
-
-</div>
-
-I'm passionate about using data, technology and analytical thinking to understand business problems and discover meaningful insights.
-
-With a background in Computer Science, I am developing my expertise in Data Analytics, Business Intelligence and AI-powered analytical solutions.
-
-- 🎓 B.Sc. Computer Science Graduate — University of Mumbai.
+- 🎓 B.Sc. Computer Science graduate.
 - 📊 Interested in Data Analytics and Business Intelligence.
-- 💻 Working with Excel, SQL, Power BI and Python.
-- 🤖 Exploring Generative AI and AI-enabled analytics.
-- 🚀 Building practical projects and continuously improving my skills.
+- 💻 Skilled in Excel, SQL, Power BI and basic Python.
+- 🤖 Exploring Generative AI and AI-powered analytics.
+- 📈 Building practical projects to strengthen my analytical and technical skills.
+- 🌱 Continuously learning and improving.
 
 ---
 
-<h2 align="center">02 — TECHNICAL SKILLS</h2>
+## 🖥️ My Tech Interests
 
-<div align="center">
+\<div align="center">
 
-### My Technology Stack
+\<img src="[https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1200&q=85](https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format\&fit=crop\&w=1200\&q=85)" width="100%" alt="Data analytics dashboard on a computer screen" />
 
-<img src="https://skillicons.dev/icons?i=python,mysql,vscode,github&theme=light" />
+\</div>
 
-<br/><br/>
-
-<img src="https://img.shields.io/badge/Microsoft%20Excel-217346?style=flat-square&logo=microsoftexcel&logoColor=white"/>
-<img src="https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square&logo=powerbi&logoColor=black"/>
-<img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white"/>
-<img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white"/>
-<img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white"/>
-<img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/Generative%20AI-0891B2?style=flat-square"/>
-
-</div>
-
-| Area | Skills |
-|---|---|
-| Data Analysis | Excel, Python, Pandas, NumPy |
-| Database | SQL, MySQL, SQL Server |
-| Visualization | Power BI, Excel Dashboards, Matplotlib |
-| Analytics | Data Cleaning, EDA, KPI Analysis |
-| AI | Generative AI, Prompt Engineering |
-| Tools | VS Code, GitHub |
+I am particularly interested in using data and technology to understand business performance, identify trends, and communicate insights through visualizations.
 
 ---
 
-<h2 align="center">03 — FEATURED PROJECTS</h2>
+## 🛠️ Technical Skills
 
-### ◈ 01. AI-Powered Titan-Inspired Retail Analytics
+### Data Analytics & Visualization
 
-**Python · SQL Server · Excel · Power BI · GenAI**
+\<div align="center">
 
-An end-to-end retail analytics project focused on revenue, costs, profitability, product performance and business insights using a synthetic Titan-inspired dataset.
+\<img src="[https://skillicons.dev/icons?i=excel,mysql,python](https://skillicons.dev/icons?i=excel,mysql,python)" />
 
-| Business Metric | Result |
-|---|---:|
-| Records Analysed | 10,564 |
-| Revenue | ₹35.79 Crore |
-| Total Profit | ₹6.64 Crore |
-| Profit Margin | 18.55% |
+\<br/>
 
-**Key Work**
-- Data preparation and validation using Python.
-- SQL-based business analysis.
-- Excel reporting and Power BI dashboards.
-- Product and regional profitability analysis.
-- AI-assisted business insight generation.
+\<img src="[https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge&logo=powerbi&logoColor=black](https://img.shields.io/badge/Power%20BI-F1C912?style=for-the-badge\&logo=powerbi\&logoColor=black)" />
+\<img src="[https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white](https://img.shields.io/badge/Advanced%20Excel-217346?style=for-the-badge\&logo=microsoftexcel\&logoColor=white)" />
 
-[↗ VIEW PROJECT](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)
+\</div>
 
----
+### Programming & Libraries
 
-### ◈ 02. Interactive Excel Sales Dashboard
+\<div align="center">
 
-**Microsoft Excel · PivotTables · Charts**
+\<img src="[https://skillicons.dev/icons?i=python](https://skillicons.dev/icons?i=python)" />
+\<img src="[https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white](https://img.shields.io/badge/Pandas-150458?style=for-the-badge\&logo=pandas\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white](https://img.shields.io/badge/NumPy-013243?style=for-the-badge\&logo=numpy\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge](https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge)" />
 
-- Built an interactive sales reporting dashboard.
-- Organized business KPIs and sales metrics.
-- Analysed sales trends and performance.
-- Presented business information through visualizations.
+\</div>
 
-[↗ VIEW PROJECT](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)
+### Database & Tools
 
----
+\<div align="center">
 
-### ◈ 03. Supply Chain Analytics
+\<img src="[https://skillicons.dev/icons?i=mysql,mssql,vscode,github,git](https://skillicons.dev/icons?i=mysql,mssql,vscode,github,git)" />
 
-**Python · SQL · Power BI**
+\<br/>
 
-- Analysed inventory and stock replenishment.
-- Identified 4,787 records below reorder point.
-- Evaluated supplier lead times.
-- Analysed monthly inventory trends.
+\<img src="[https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white](https://img.shields.io/badge/SQL%20Server-CC2927?style=for-the-badge\&logo=microsoftsqlserver\&logoColor=white)" />
+\<img src="[https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black](https://img.shields.io/badge/Google%20Colab-F9AB00?style=for-the-badge\&logo=googlecolab\&logoColor=black)" />
 
----
+\</div>
 
-### ◈ 04. SQL & Power BI Business Analytics
+### AI & Productivity
 
-**SQL Server · Power BI**
+\<div align="center">
 
-- Analysed 10,000 transaction records.
-- Used CTEs and window functions.
-- Performed SQL data validation.
-- Analysed regional profitability and product revenue.
+\<img src="[https://img.shields.io/badge/Generative%20AI-6C63FF?style=for-the-badge](https://img.shields.io/badge/Generative%20AI-6C63FF?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/AI--Powered%20Analytics-0891B2?style=for-the-badge](https://img.shields.io/badge/AI--Powered%20Analytics-0891B2?style=for-the-badge)" />
+\<img src="[https://img.shields.io/badge/Prompt%20Engineering-0F172A?style=for-the-badge](https://img.shields.io/badge/Prompt%20Engineering-0F172A?style=for-the-badge)" />
+
+\</div>
 
 ---
 
-<h2 align="center">04 — EXPERIENCE</h2>
+## 📊 Featured Projects
 
-### Data Mapping & MySQL Database Intern
+### 1. AI-Powered Retail Sales & Profitability Analytics
 
-**Vyosim Techlab, Kudal**
+\<a href="[https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics](https://github.com/Diyapatkar/AI-Powered-Titan-Retail-Sales-Cost-Profitability-Analytics)"> \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
 
-📅 February 2024 – June 2024
+An end-to-end retail analytics project using a Titan-inspired synthetic dataset to analyze sales, costs, profitability and business performance.
 
-- Gained practical exposure to MySQL databases and data mapping.
-- Worked with relational database concepts.
-- Developed an understanding of SQL querying and database organization.
-- Improved technical and analytical problem-solving skills.
+**Key Highlights**
+
+- Analyzed 10,564 records.
+- Evaluated revenue, cost, profit and profit margins.
+- Identified top-performing product categories and regions.
+- Created dashboards for executive, operations and product profitability analysis.
+- Used Python, SQL Server, Excel and Power BI.
+- Explored AI-generated business insights.
+
+**Tools:** Python | Pandas | NumPy | SQL Server | Excel | Power BI | Generative AI
+
+### 2. Interactive Excel Sales Dashboard
+
+\<a href="[https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard](https://github.com/Diyapatkar/Interactive-Excel-Sales-Dashboard)"> \<img src="[https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/VIEW%20PROJECT-0891B2?style=for-the-badge\&logo=github\&logoColor=white)" /> \</a>
+
+An interactive Excel dashboard designed to explore sales performance and communicate business insights through visual reporting.
+
+**Key Highlights**
+
+- Organized and analyzed sales data.
+- Used PivotTables and charts.
+- Designed an interactive dashboard.
+- Presented business performance through visual summaries.
+
+**Tools:** Microsoft Excel | PivotTables | Charts | Data Analysis
+
+### 3. Supply Chain Analytics
+
+A data analytics project focused on inventory performance, reorder levels, product demand and supplier lead times.
+
+**Key Highlights**
+
+- Analyzed inventory and reorder-point data.
+- Identified products below reorder levels.
+- Explored supplier lead-time patterns.
+- Examined monthly demand trends.
+
+**Tools:** Python | SQL | Excel | Power BI
+
+### 4. SQL & Power BI Business Analytics
+
+A business analytics project combining SQL querying and Power BI reporting to understand transaction performance.
+
+**Key Highlights**
+
+- Analyzed 10,000 transactions.
+- Used SQL CTEs and window functions.
+- Performed data validation.
+- Compared revenue and profit across product categories and regions.
+
+**Tools:** SQL | Power BI | Data Visualization
 
 ---
 
-<h2 align="center">05 — CERTIFICATIONS</h2>
+## 🎓 Education
 
-| Certification | Organization |
-|---|---|
-| Data Science & Analytics | HP Foundation |
-| GenAI Powered Data Analytics Simulation | TATA |
-| Data Analytics Job Simulation | Deloitte |
-| Data Analytics | Coursera |
-| Excel Skills Simulation | Forage |
-| Data Analyst Course | Udemy |
-| Design Fundamentals with AI | Adobe |
-| Data Mapping & MySQL Internship | Vyosim Techlab |
-| BCG X GenAI Job Simulation | BCG X |
-| Using AI in the Workplace | Forage |
-
-<div align="center">
-
-**[VIEW CERTIFICATE REPOSITORY ↗](https://github.com/Diyapatkar/Certifications)**
-
-</div>
-
----
-
-<h2 align="center">06 — EDUCATION</h2>
-
-<div align="center">
-
-### Bachelor of Science — Computer Science
+**Bachelor of Science – Computer Science**
 
 Sant Rawool Maharaj Mahavidyalaya, Kudal
+University of Mumbai
 
-University of Mumbai · 2026
-
-**CGPA: 7.45**
-
-</div>
+- Graduation Year: 2026
+- CGPA: 7.45
 
 ---
 
-<h2 align="center">07 — GITHUB ANALYTICS</h2>
+## 💼 Internship Experience
 
-<div align="center">
+**Data Mapping & MySQL Database Intern**
+Vyosim Techlab, Kudal
+February 2024 – June 2024
 
-<img src="https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&bg_color=FFFFFF&title_color=071A33&icon_color=0891B2&text_color=334155" width="48%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&bg_color=FFFFFF&title_color=071A33&text_color=334155" width="48%"/>
-
-<img src="https://streak-stats.demolab.com?user=Diyapatkar&hide_border=true&background=FFFFFF&ring=0891B2&fire=0891B2&currStreakLabel=071A33&sideLabels=071A33&currStreakNum=071A33&sideNums=071A33" width="65%"/>
-
-</div>
+- Gained practical exposure to data mapping and MySQL databases.
+- Worked with database-related tasks and structured data.
+- Developed an understanding of data organization and database concepts.
 
 ---
 
-<h2 align="center">08 — LET'S CONNECT</h2>
+## 📜 Certifications & Learning
 
-<div align="center">
+I continuously work on improving my technical knowledge through courses, certifications and virtual job simulations.
 
-### Open to Learning. Ready to Contribute.
+**Selected Learning & Certifications**
 
-Interested in entry-level opportunities in Data Analytics, Business Intelligence and AI-enabled analytics.
+- Deloitte – Data Analytics Job Simulation
+- HP Foundation – Data Science & Analytics
+- TATA – GenAI Powered Data Analytics Job Simulation
+- Coursera – Data Analytics
+- Forage – Excel Skills
+- BCG X – GenAI Job Simulation
+- Using AI in the Workplace – Job Simulation
+- Udemy – Data Analyst Course
+- Adobe – Design Fundamentals with AI
+- Data Mapping & MySQL Database Internship Certificate
 
-<br/>
+📂 **Explore my certificates:**
+[View My Certifications Repository](https://github.com/Diyapatkar/Certifications)
 
-<a href="YOUR_LINKEDIN_URL">
-<img src="https://img.shields.io/badge/CONNECT%20ON%20LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
-</a>
+---
 
-<a href="https://github.com/Diyapatkar">
-<img src="https://img.shields.io/badge/EXPLORE%20GITHUB-071A33?style=for-the-badge&logo=github&logoColor=white"/>
-</a>
+## 📈 GitHub Activity
 
-<br/><br/>
+\<div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:22D3EE,100:071A33&section=footer" width="100%"/>
+\<img src="[https://github-readme-stats.vercel.app/api?username=Diyapatkar&show_icons=true&hide_border=true&title_color=0891B2&icon_color=0891B2&text_color=334155&bg_color=FFFFFF](https://github-readme-stats.vercel.app/api?username=Diyapatkar\&show_icons=true\&hide_border=true\&title_color=0891B2\&icon_color=0891B2\&text_color=334155\&bg_color=FFFFFF)" height="165" alt="GitHub statistics" />
 
-**BUILDING SKILLS · EXPLORING DATA · CREATING IMPACT**
+\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar&layout=compact&hide_border=true&title_color=0891B2&text_color=334155&bg_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=Diyapatkar\&layout=compact\&hide_border=true\&title_color=0891B2\&text_color=334155\&bg_color=FFFFFF)" height="165" alt="Most used programming languages" />
 
-</div>
+\<br/>\<br/>
+
+\<img src="[https://streak-stats.demolab.com?user=Diyapatkar&hide_border=true&background=FFFFFF&ring=0891B2&fire=06B6D4&currStreakLabel=0891B2&sideLabels=334155&dates=64748B](https://streak-stats.demolab.com?user=Diyapatkar\&hide_border=true\&background=FFFFFF\&ring=0891B2\&fire=06B6D4\&currStreakLabel=0891B2\&sideLabels=334155\&dates=64748B)" width="70%" alt="GitHub contribution streak" />
+
+\</div>
+
+---
+
+## 🎯 Career Objective
+
+To begin my career in Data Analytics or Business Intelligence, where I can apply my knowledge of Excel, SQL, Power BI and Python, work on meaningful data-driven problems, and continue developing my analytical and technical abilities.
+
+---
+
+## 🤝 Let's Connect
+
+\<div align="center">
+
+I'm always interested in connecting with professionals, learning from the data community, and exploring entry-level opportunities in Data Analytics and Business Intelligence.
+
+\<br/>
+
+\<a href="YOUR_LINKEDIN_URL">
+\<img src="[https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect%20with%20Me-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+\</a>
+
+\<a href="[https://github.com/Diyapatkar](https://github.com/Diyapatkar)">
+\<img src="[https://img.shields.io/badge/GitHub-Explore%20My%20Projects-0F172A?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Explore%20My%20Projects-0F172A?style=for-the-badge\&logo=github\&logoColor=white)" />
+\</a>
+
+\<br/>\<br/>
+
+### ✨ Turning Data Into Insights. Learning, Building & Growing.
+
+\<img src="[https://capsule-render.vercel.app/api?type=rect&height=8&color=22D3EE](https://capsule-render.vercel.app/api?type=rect\&height=8\&color=22D3EE)" width="100%" />
+
+\</div>
