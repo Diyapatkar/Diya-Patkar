@@ -1,44 +1,23 @@
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:0B1F36,100:00D9FF&height=180&section=header&text=DIYA%20RAMESH%20PATKAR&fontSize=42&fontColor=FFFFFF&fontAlignY=40&animation=fadeIn)
-
-![AI Network](https://images.unsplash.com/photo-1518770660439-4636190af475?w=1200)
-### ASPIRING DATA ANALYST
-**DATA ANALYTICS  |  BUSINESS INTELLIGENCE  |  GENERATIVE AI**
-
-![Typing Animation](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=19&duration=2200&pause=700&color=0891B2&center=true&vCenter=true&width=750&height=50&lines=%3E+Transforming+Raw+Data+Into+Insights;%3E+Building+Intelligent+Dashboards;%3E+Exploring+AI-Powered+Analytics;%3E+Turning+Business+Data+Into+Decisions)
-
-![Profile Banner](https://capsule-render.vercel.app/api?type=rect&height=50&color=0ABDE3&text=DATA%20ANALYTICS&fontColor=FFFFFF&fontSize=28&animation=fadeIn)
-### Aspiring Data Analyst | SQL | Power BI | Excel | Python | Generative AI
-
-
-![Typing SVG](https://readme-typing-svg.demolab.com?font=Inter&weight=500&size=20&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&width=650&lines=Turning+Data+Into+Meaningful+Insights;Exploring+Business+Intelligence;Building+Analytics+Projects;Learning+and+Growing+with+AI)
-
----
-
-### ⚡ TECHNOLOGY STACK
-
-| ANALYTICS & BI | PROGRAMMING | DATABASE & AI |
-|:---:|:---:|:---:|
-| ![Excel](https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white) | ![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white) | ![SQL](https://img.shields.io/badge/SQL-00758F?style=for-the-badge&logo=mysql&logoColor=white) |
-| ![Power BI](https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black) | ![Pandas](https://img.shields.io/badge/PANDAS-150458?style=for-the-badge&logo=pandas&logoColor=white) | ![GenAI](https://img.shields.io/badge/GENERATIVE_AI-6C63FF?style=for-the-badge) |
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFFFFF,50:DBF5FF,100:0891B2&height=220&section=header&text=DIYA%20RAMESH%20PATKAR&fontSize=40&fontColor=0B1F36&fontAlignY=38&desc=ASPIRING%20DATA%20ANALYST&descSize=20&descColor=0891B2&descAlignY=60&animation=fadeIn" width="100%" alt="Diya Ramesh Patkar"/>
+  <br>
+  <strong>DATA ANALYTICS&nbsp; | &nbsp;BUSINESS INTELLIGENCE&nbsp; | &nbsp;GENERATIVE AI</strong>
+</div>
+<p align="center" style="margin:4px 0 12px 0;">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=15&duration=2500&pause=800&color=0891B2&center=true&vCenter=true&width=650&height=35&lines=Transforming+Data+Into+Insights;Building+Interactive+Dashboards;Exploring+AI-Powered+Analytics;Turning+Data+Into+Better+Decisions" alt="Typing animation"/>
+</p>
+<p align="center">
+  <a href="https://www.linkedin.com/in/diya-patkar-b8944a396">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/Diyapatkar">
+    <img src="https://img.shields.io/badge/GitHub-Follow-0B1F36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-### 🌐 CONNECT WITH ME
-
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-[![GitHub](https://img.shields.io/badge/GITHUB-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diyapatkar)
-
----
-
-**`[ SYSTEM STATUS ]`** Learning • Building • Analyzing • Innovating
-
-![Divider](https://capsule-render.vercel.app/api?type=rect&color=0ABDE3&height=3&section=footer)
-
----
-
----
-
-## 👋 About Me
+## 👩🏻‍💼 About Me
 
 I am a **B.Sc. Computer Science graduate** and an aspiring Data Analyst passionate about transforming raw data into meaningful insights.
 
@@ -53,7 +32,7 @@ I enjoy exploring datasets, identifying trends, creating interactive dashboards,
 
 ---
 
-## 🛠️ Technical Skills
+## 👩🏻‍💻 Technical Skills
 
 ### Data Analytics & Visualization
 
@@ -223,20 +202,32 @@ February 2024 – June 2024
 
 ## 🎯 Career Objective
 
-To begin my career in Data Analytics or Business Intelligence, where I can apply my knowledge of Excel, SQL, Power BI and Python, work on meaningful data-driven problems, and continue developing my analytical and technical abilities.
+As an aspiring Data Analyst, I aim to begin my professional journey in Data Analytics and Business Intelligence by applying my skills in Excel, SQL, Power BI, and Python. I am eager to work on real-world business problems, transform data into meaningful insights, and continuously strengthen my analytical and technical skills.
 
 ---
 
 ## 🤝 Let's Connect
 
-I am interested in connecting with professionals, learning from the data community, and exploring entry-level opportunities in Data Analytics and Business Intelligence.
+I welcome opportunities to connect with industry professionals, learn from the data community, collaborate on meaningful projects, and explore entry-level opportunities in Data Analytics and Business Intelligence.
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](YOUR_LINKEDIN_URL)
-
-[![GitHub](https://img.shields.io/badge/GitHub-Explore_My_Projects-0F172A?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Diyapatkar)
+<p align="center">
+  <a href="https://www.linkedin.com/in/diya-patkar-b8944a396">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect_with_Me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://github.com/Diyapatkar">
+    <img src="https://img.shields.io/badge/GitHub-Explore_My_Projects-0B1F36?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
 
 ---
 
-### ✨ Turning Data Into Insights. Learning, Building & Growing.
+<p align="center">
+  <strong>Thank you for visiting my profile!</strong>
+  <br/>
+  <sub>Learning continuously • Building projects • Growing with data</sub>
+</p>
 
-![Footer](https://capsule-render.vercel.app/api?type=rect&height=90&color=0ABDE3&section=footer)
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=8&color=0891B2" width="100%" alt="Footer"/>
+</p>
